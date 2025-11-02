@@ -1,0 +1,54 @@
+/* Tipos de borde */
+
+:root {
+  --border: 1px solid #D4D4D4 ;
+  --border-radius: 12px;
+}
+
+/* Fondos */
+
+:root {
+  /* Colores del fondo del boton base */
+  --background-color-default: #6D28D9;
+  --background-color-secondary : #E5E5E5;
+  --background-color-outline: #FFFFFF;
+
+  /* Colores del fondo del boton al pasar el mouse */
+  --background-color-hover-default: #8952E0;
+  --background-color-hover-secondary : #CCCCCC;
+  --background-color-hover-outline: #E6E6E6;
+
+  /* Colores del fondo del boton al hacer click */
+  --background-color-active-default: #5B21B6;
+  --background-color-active-secondary : #A3A3A3;
+  --background-color-active-outline: #F5F5F5;
+
+  /* Colores del fondo del boton al estar desabilitado */
+  --background-color-disable-default: #AC78FF;
+  --background-color-disable-secondary : #E2E2E2;
+  --background-color-disable-outline: #FFFFFF;
+}
+
+/* Color del texto del boton */
+
+:root {
+  --button-text-color-default: #FFFFFF;
+  --button-text-color-secondary: #262626;
+  --button-text-color-outline: #262626;
+}
+
+/* Tamaños del boton */ 
+
+:root {
+  /* Anchura del boton */
+  --button-width-default: 77px;
+  --button-width-sm: 69px;
+  --button-width-lg: 109px;
+  --button-width-icon: 40px;
+
+  /* Altura del boton */
+  --button-height-default: 40px;
+  --button-height-sm: 36px;
+  --button-height-lg: 44px;
+  --button-height-icon: 40px;
+}

@@ -1,0 +1,44 @@
+@import "../../../assets/globalButtonStyles.css";
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  background-color: var(--background-color-base);
+
+  color: var(--button-text-color);
+  
+  min-width: var(--button-width);
+
+  max-height: var(--button-height);
+  min-height: var(--button-height);
+
+  padding: 0 1rem;
+
+  border: var(--button-border);
+  border-radius: var(--border-radius);
+  
+  text-align: center;
+
+  cursor: pointer;
+} 
+
+.button:hover { background-color: var(--background-color-hover); }
+
+.button:active { background-color: var(--background-color-active); }
+
+.button:disabled { background-color: var(--background-color-disable); cursor: not-allowed;}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+}
